@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق أذكار المسلم - الأيقونات</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f7f9;
+            color: #333;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: linear-gradient(135deg, #4a89dc, #5d9cec);
+            color: white;
+            border-radius: 10px;
+        }
+        
+        h1 {
+            margin: 0;
+            font-size: 2.2rem;
+        }
+        
+        .description {
+            font-size: 1.1rem;
+            margin: 15px 0;
+        }
+        
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        .section {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        h2 {
+            color: #4a89dc;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        
+        .icon-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .icon-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            transition: transform 0.2s;
+        }
+        
+        .icon-item:hover {
+            transform: translateY(-5px);
+            background: #e8f4f8;
+        }
+        
+        .icon {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .icon-label {
+            text-align: center;
+            font-size: 0.9rem;
+        }
+        
+        .instructions {
+            background-color: #e8f4f8;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        
+        .step {
+            margin-bottom: 15px;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .step:before {
+            content: "•";
+            color: #4a89dc;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        .code {
+            background-color: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>تطبيق أذكار المسلم - الأيقونات</h1>
+        <p class="description">طريقة الحصول على الأيقونات وتضمينها في التطبيق</p>
+    </header>
+    
+    <div class="container">
+        <div class="section">
+            <h2>أيقونات الفئات</h2>
+            <div class="icon-grid">
+                <div class="icon-item">
+                    <div class="icon">☀️</div>
+                    <div class="icon-label">أذكار الصباح</div>
+                </div>
+                <div class="icon-item">
+                    <div class="icon">🌙</div>
+                    <div class="icon-label">أذكار المساء</div>
+                </div>
+                <div class="icon-item">
+                    <div class="icon">🛏️</div>
+                    <div class="icon-label">أذكار النوم</div>
+                </div>
+                <div class="icon-item">
+                    <div class="icon">🙏</div>
+                    <div class="icon-label">أذكار بعد الصلاة</div>
+                </div>
+                <div class="icon-item">
+                    <div class="icon">💧</div>
+                    <div class="icon-label">أذكار الوضوء</div>
+                </div>
+                <div class="icon-item">
+                    <div class="icon">🕌</div>
+                    <div class="icon-label">أذكار المسجد</div>
+                </div>
+                <div class="icon-item">
+                    <div class="icon">🏠</div>
+                    <div class="icon-label">أذكار المنزل</div>
+                </div>
+                <div class="icon-item">
+                    <div class="icon">🚗</div>
+                    <div class="icon-label">أذكار السفر</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>أيقونات الواجهة</h2>
+            <div class="icon-grid">
+                <div class="icon-item">
+                    <div class="icon">📁</div>
+                    <div class="icon-label">الفئات</div>
+                </div>
+                <div class="icon-item">
+                    <div class="icon">⭐</div>
+                    <div class="icon-label">المفضلة</div>
+                </div>
+                <div class="icon-item">
+                    <div class="icon">⚙️</div>
+                    <div class="icon-label">الإعدادات</div>
+                </div>
+                <div class="icon-item">
+                    <div class="icon">📋</div>
+                    <div class="icon-label">نسخ</div>
+                </div>
+                <div class="icon-item">
+                    <div class="icon">📤</div>
+                    <div class="icon-label">مشاركة</div>
+                </div>
+                <div class="icon-item">
+                    <div class="icon">▶️</div>
+                    <div class="icon-label">تشغيل</div>
+                </div>
+                <div class="icon-item">
+                    <div class="icon">⏸️</div>
+                    <div class="icon-label">إيقاف</div>
+                </div>
+                <div class="icon-item">
+                    <div class="icon">🔍</div>
+                    <div class="icon-label">بحث</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="instructions">
+        <h2>كيفية الحصول على أيقونات PWA</h2>
+        
+        <div class="step">
+            <strong>1. إنشاء أيقونة أساسية:</strong> صمم أيقونة بحجم 512x512 بكسل أو اختر صورة مناسبة
+        </div>
+        
+        <div class="step">
+            <strong>2. استخدام أداة PWA Builder:</strong>
+            <p>اذهب إلى <a href="https://www.pwabuilder.com/imageGenerator" target="_blank">pwabuilder.com/imageGenerator</a></p>
+        </div>
+        
+        <div class="step">
+            <strong>3. رفع الصورة وتنزيل النتيجة:</strong>
+            <p>سيتم توليد جميع المقاسات المطلوبة تلقائياً</p>
+        </div>
+        
+        <div class="step">
+            <strong>4. إضافة الأيقونات إلى مشروعك:</strong>
+            <p>أنشئ مجلد <code>icons</code> في مشروعك وأضف الملفات المنشورة</p>
+        </div>
+        
+        <div class="step">
+            <strong>5. تضمين الأيقونات في HTML:</strong>
+            <div class="code">
+&lt;link rel="icon" href="icons/favicon.ico"&gt;
+&lt;link rel="apple-touch-icon" href="icons/icon-192.png"&gt;
+&lt;link rel="manifest" href="manifest.json"&gt;
+            </div>
+        </div>
+        
+        <div class="step">
+            <strong>6. تكوين ملف manifest.json:</strong>
+            <div class="code">
+{
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
+            </div>
+        </div>
+    </div>
+</body>
+</html>

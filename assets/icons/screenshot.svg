@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="540" height="720" viewBox="0 0 540 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="540" height="720" fill="#f5f5f5"/>
+  <rect y="0" width="540" height="80" fill="#0a6847"/>
+  <text x="270" y="50" font-family="Arial, sans-serif" font-size="24" fill="white" text-anchor="middle">أذكار المسلم</text>
+  
+  <!-- Category Cards -->
+  <rect x="20" y="100" width="150" height="120" rx="10" fill="white" stroke="#ddd" stroke-width="1"/>
+  <text x="95" y="160" font-family="Arial, sans-serif" font-size="16" fill="#333" text-anchor="middle">أذكار الصباح</text>
+  
+  <rect x="190" y="100" width="150" height="120" rx="10" fill="white" stroke="#ddd" stroke-width="1"/>
+  <text x="265" y="160" font-family="Arial, sans-serif" font-size="16" fill="#333" text-anchor="middle">أذكار المساء</text>
+  
+  <rect x="360" y="100" width="150" height="120" rx="10" fill="white" stroke="#ddd" stroke-width="1"/>
+  <text x="435" y="160" font-family="Arial, sans-serif" font-size="16" fill="#333" text-anchor="middle">أذكار النوم</text>
+  
+  <rect x="20" y="240" width="150" height="120" rx="10" fill="white" stroke="#ddd" stroke-width="1"/>
+  <text x="95" y="300" font-family="Arial, sans-serif" font-size="16" fill="#333" text-anchor="middle">أذكار الاستيقاظ</text>
+  
+  <rect x="190" y="240" width="150" height="120" rx="10" fill="white" stroke="#ddd" stroke-width="1"/>
+  <text x="265" y="300" font-family="Arial, sans-serif" font-size="16" fill="#333" text-anchor="middle">أذكار بعد الصلاة</text>
+  
+  <rect x="360" y="240" width="150" height="120" rx="10" fill="white" stroke="#ddd" stroke-width="1"/>
+  <text x="435" y="300" font-family="Arial, sans-serif" font-size="16" fill="#333" text-anchor="middle">أذكار المسجد</text>
+  
+  <!-- Bottom Navigation -->
+  <rect y="670" width="540" height="50" fill="white" stroke="#eee" stroke-width="1"/>
+  <text x="90" y="700" font-family="Arial, sans-serif" font-size="14" fill="#0a6847" text-anchor="middle">الرئيسية</text>
+  <text x="270" y="700" font-family="Arial, sans-serif" font-size="14" fill="#666" text-anchor="middle">المفضلة</text>
+  <text x="450" y="700" font-family="Arial, sans-serif" font-size="14" fill="#666" text-anchor="middle">الإعدادات</text>
+</svg>
